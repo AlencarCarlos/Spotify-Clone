@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MySpotify</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🎧 MySpotify</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Playlists</a>
+      <a href="#">Artists</a>
+      <a href="#">Favorites</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Discover Your Perfect Sound</h1>
+    <p>The best songs, all in one place.</p>
+    <button onclick="scrollToSection()">Listen Now</button>
+  </section>
+
+  <section class="music-section" id="music">
+    <h2>🔥 Popular Songs</h2>
+    <div class="music-grid">
+      
+      <!--Music cards-->
+      <div class="music-card" 
+           onmouseenter="showPreview(this)" 
+           onmouseleave="hidePreview(this)"
+           data-video="https://open.spotify.com/intl-pt/track/7qiZfU4dY1lWllzX7mPBI3">
+        <div class="img-container">
+          <img src="./img/Shape-of-you.jpg" alt="Ed Sheeran Cover">
+          <div class="video-preview"></div>
+        </div>
+        <h3>Shape of You</h3>
+        <p>Ed Sheeran</p>
+      </div>
+
+      <div class="music-card" 
+           onmouseenter="showPreview(this)" 
+           onmouseleave="hidePreview(this)"
+           data-video="https://open.spotify.com/intl-pt/track/1De425SCFJULIHbcmeebUw">
+        <div class="img-container">
+          <img src="./img/Chris Grey.jpg" alt="Chris Grey Cover">
+          <div class="video-preview"></div>
+        </div>
+        <h3>Let The World Burn</h3>
+        <p>Chris Grey</p>
+      </div>
+
+      <div class="music-card" 
+           onmouseenter="showPreview(this)" 
+           onmouseleave="hidePreview(this)"
+           data-video="https://open.spotify.com/intl-pt/track/2kQuhkFX7uSVepCD3h29g5">
+        <div class="img-container">
+          <img src="./img/Akon Hits.jpg" alt="Akon Cover">
+          <div class="video-preview"></div>
+        </div>
+        <h3>Smack That</h3>
+        <p>Akon</p>
+      </div>
+
+      <div class="music-card" 
+           onmouseenter="showPreview(this)" 
+           onmouseleave="hidePreview(this)"
+           data-video="https://open.spotify.com/intl-pt/track/1z9kQ14XBSN0r2v6fx4IdG">
+        <div class="img-container">
+          <img src="./img/Rihanna.jpg" alt="Rihanna Cover">
+          <div class="video-preview"></div>
+        </div>
+        <h3>Diamonds</h3>
+        <p>Rihanna</p>
+      </div>
+
+      <div class="music-card" 
+           onmouseenter="showPreview(this)" 
+           onmouseleave="hidePreview(this)"
+           data-video="https://open.spotify.com/intl-pt/track/2gSNBigeWMVtY3QBIvPAEc">
+        <div class="img-container">
+          <img src="" alt="Music Cover">
+          <div class="video-preview"></div>
+        </div>
+        <h3>Bad</h3>
+        <p>Artist Name</p>
+      </div>
+
+      <div class="music-card" 
+           onmouseenter="showPreview(this)" 
+           onmouseleave="hidePreview(this)"
+           data-video="">
+        <div class="img-container">
+          <img src="" alt="Music Cover">
+          <div class="video-preview"></div>
+        </div>
+        <h3>Song Title</h3>
+        <p>Artist Name</p>
+      </div>
+
+      <div class="music-card" 
+           onmouseenter="showPreview(this)" 
+           onmouseleave="hidePreview(this)"
+           data-video="">
+        <div class="img-container">
+          <img src="" alt="Music Cover">
+          <div class="video-preview"></div>
+        </div>
+        <h3>Song Title</h3>
+        <p>Artist Name</p>
+      </div>
+
+      <div class="music-card" 
+           onmouseenter="showPreview(this)" 
+           onmouseleave="hidePreview(this)"
+           data-video="">
+        <div class="img-container">
+          <img src="" alt="Music Cover">
+          <div class="video-preview"></div>
+        </div>
+        <h3>Song Title</h3>
+        <p>Artist Name</p>
+      </div>
+
+      <div class="music-card" 
+           onmouseenter="showPreview(this)" 
+           onmouseleave="hidePreview(this)"
+           data-video="">
+        <div class="img-container">
+          <img src="" alt="Music Cover">
+          <div class="video-preview"></div>
+        </div>
+        <h3>Song Title</h3>
+        <p>Artist Name</p>
+      </div>
+
+      <div class="music-card" 
+           onmouseenter="showPreview(this)" 
+           onmouseleave="hidePreview(this)"
+           data-video="">
+        <div class="img-container">
+          <img src="" alt="Music Cover">
+          <div class="video-preview"></div>
+        </div>
+        <h3>Song Title</h3>
+        <p>Artist Name</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 MySpotify | Made with ❤️ by Carlos</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
